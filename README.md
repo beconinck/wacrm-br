@@ -1,3 +1,5 @@
+![wacrm-br](./assets/banner.jpg)
+
 # wacrm-br
 
 CRM de WhatsApp auto-hospedável para pequenas e médias empresas brasileiras. A equipe atende vários clientes no mesmo número, organiza os contatos, acompanha os negócios em um funil, faz disparos com modelos aprovados pela Meta e cria automações sem código. Tudo em português, com valores em R$.
